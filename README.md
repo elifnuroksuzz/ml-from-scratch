@@ -4,6 +4,10 @@ Klasik makine öğrenmesi algoritmalarının yalnızca **NumPy** ile, sıfırdan
 
 Amaç kütüphane yazmak değil, her yöntemin içinde ne olduğunu görünür kılmak: kayıp fonksiyonu, gradyan, bölünme kriteri, güncelleme kuralı.
 
+![Sıfırdan yazılmış sınıflandırıcıların karar sınırları](docs/decision_boundaries.png)
+
+Yukarıdaki görsel, her sınıflandırıcının iki yapay veri setinde çizdiği karar sınırını gösteriyor (başlıktaki değer eğitim doğruluğu). Doğrusal modeller iç içe halkaları ayıramazken ağaç, kNN ve MLP ayırabiliyor; ağaç tabanlı modellerin sınırları eksenlere paralel basamaklar halinde. Yeniden üretmek için: `python examples/plot_decision_boundaries.py`.
+
 ## Algoritmalar
 
 | Dosya | Algoritma | Notlar |
